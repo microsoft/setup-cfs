@@ -103,7 +103,7 @@ runs:
       if: ${{ inputs.nuget == 'true' && runner.os == 'Windows' }}
       shell: pwsh
       run: |
-        iex "& { $(irm https://aka.ms/install-artifacts-credprovider.ps1) } -AddNetfx"
+        iex "& { $(irm https://aka.ms/install-artifacts-credprovider.ps1) } -AddNetfx48"
 
     - name: Install Artifacts Credential Helper on Linux
       if: ${{ inputs.nuget == 'true' && runner.os == 'Linux' }}
